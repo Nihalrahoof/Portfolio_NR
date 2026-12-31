@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nihal Rahoof — Embedded Engineer & Full-Stack Developer</title>
+  <meta name="description" content="Muhammed Nihal C (Nihal Rahoof) builds autonomous vehicles, electric vehicle safety systems and AI-powered web software. Explore his projects, experience and writing.">
+  <meta name="theme-color" content="#f8f9fb">
+  <link rel="icon" href="assets/images/nr.svg">
+  
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/workbench.css">
+  <script defer src="assets/js/projects-data.js"></script>
+  <script defer src="assets/js/content.js"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/plots.js"></script>
+  <script defer src="assets/js/workbench.min.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 1 1 1h14q1 0 1-1v-4"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 7.6 6a2.3 2.3 0 0 0 2.8 0L21 6"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 1h16q3 0 3 3v16q0 3-3 3H4q-3 0-3-3V4q0-3 3-3m.6 8.4h3.2V20H4.6zm1.6-5.3a1.84 1.84 0 1 0 0 3.68 1.84 1.84 0 0 0 0-3.68M10 9.4V20h3.2v-5.4c0-3.2 3.7-3.6 3.7-.2V20h3.2v-6.5c0-5.4-5.2-5.2-7-2.8V9.4z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="m2 22 1.5-5a10 10 0 1 1 3.7 3.8Z"/><path fill="currentColor" stroke="none" d="M8 6c-2 1-2 3.6-.4 6 1.8 2.7 5 5.4 8 5 1.2-.2 2.5-1.2 2.5-2.7L15 12.7c-.8-.3-1.1 1.7-2.1 1.3a9 9 0 0 1-3.2-3c-.5-.8 1.1-1.3.8-2L9.3 6.3z"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.7" ry="10"/><path d="M2 12h20M4 6.5Q12 9 20 6.5M4 17.5Q12 15 20 17.5"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3h2"/></symbol>
+</svg>
+<a class="skip" href="#projects">Skip to projects</a>
+<header>
+  <div class="wrap bar">
+    <a href="#home" aria-label="Nihal Rahoof home"><img class="logo" src="assets/images/nr.svg" width="63" height="30" alt="NR"></a>
+    <nav id="nav" aria-label="Primary">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <div class="extras">
+        <button aria-expanded="false" aria-controls="more">More <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div id="more">
+          <a href="#skills">Skills</a><a href="#leadership">Leadership</a>
+          <a href="#blog">Blog</a><a href="#services">Services</a>
+        </div>
+      </div>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn dark">Let’s talk <svg><use href="#arrow"/></svg></a>
+      <button class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="home">
+    <div class="wrap cover">
+      <div class="welcome">
+        <div class="hi"><span class="avatar"><img src="assets/images/profile.webp" alt=""></span>Hey, I’m</div>
+        <h1>Nihal<br>Rahoof<span>.</span></h1>
+        <p>Embedded Engineer <em>&amp;</em><br class="narrow"> Full-Stack Developer</p>
+        <div class="buttons">
+          <a class="btn accent" href="#projects">View projects <svg class="se"><use href="#arrow"/></svg></a>
+          <a class="btn outline" href="assets/Muhammed_Nihal_Resume2025.pdf" download>Resume <svg><use href="#download"/></svg></a>
+        </div>
+      </div>
+      <div class="bench">
+        <div class="surface"></div>
+        <div class="model device" tabindex="0" role="group" aria-label="Neural PID controller illustration. Press 1, 2 or 3 or use the arrow keys to change terrain. Drag to tilt.">
+          <img src="assets/images/console.webp" alt="A conceptual STM32 controller with a live response graph">
+        </div>
+        <div class="mode-tools">
+          <button id="mode" class="micro" title="Change simulated terrain"><svg viewBox="0 0 30 24"><path d="M1 12h7l3-9 5 18 4-13 3 4h6"/></svg><span aria-live="polite">Terrain sim / Level</span><span class="swap">↻</span></button>
+          <button class="pause" aria-label="Pause animation"></button>
+        </div>
+        <button class="hint" aria-label="Try the terrain keys">
+          <svg viewBox="0 0 154 94" aria-hidden="true"><path d="M145 74C130 83 105 92 96 76C89 63 111 54 117 69C125 91 60 102 23 23M17 49L22 19Q30 32 50 35"/></svg>
+          <span>Try the keys!</span>
+        </button>
+      </div>
+    </div>
+    <div class="wrap rail">
+      <div class="icons">
+        <a href="https://www.linkedin.com/in/nihal-rahoof-242053170" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#linkedin"/></svg></a>
+        <a href="mailto:Nihalrahoof123@gmail.com" aria-label="Email"><svg><use href="#mail"/></svg></a>
+        <a href="https://wa.me/918078188354" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+      </div>
+      <a class="scroll micro" href="#projects"><svg><use href="#down"/></svg> Scroll to explore</a>
+      <div class="location micro"><svg><use href="#globe"/></svg> India <i>/</i> <time id="time">IST</time></div>
+    </div>
+  </section>
+  <section id="projects" class="chapter">
+    <div class="sequence">
+      <div class="reel">
+        <div class="wrap">
+          <div class="reel-head">
+            <h2>Projects<span>.</span></h2>
+            <div class="progress micro" aria-hidden="true">
+              <span id="frame-number">01</span><div class="meter"><i></i></div><span>04</span>
+            </div>
+          </div>
+          <div class="exhibits">
+            <div class="gallery">
+              <div class="model object" tabindex="0" role="group" aria-label="Rotate this illustration by dragging or using left and right arrows. Scroll to run the simulation."><img src="assets/images/pulse.webp" alt=""></div>
+            </div>
+            <div class="project-copy"><div class="specs"></div><div class="stages" aria-hidden="true"></div></div>
+          </div>
+          <div class="reel-foot micro" aria-hidden="true">
+            <span class="signal"><i></i><span class="demo-title">Simulation /</span><span id="component"></span></span>
+            <div class="trace">
+              <span></span>
+              <svg viewBox="0 0 140 32"><path class="guide" d="M1 16H139"/><path class="curve"/><path class="run"/><circle r="3"/></svg>
+            </div>
+            <span id="scroll-next"><svg><use href="#down"/></svg> Scroll to simulate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap" id="archive">
+      <h2>All projects<span>.</span></h2>
+      <p class="archive-caption"><span class="archive-drag">Drag a model sideways to move its parts. </span>The models and screens are illustrations with simulated readings.</p>
+      <div class="tools">
+        <div class="filters" aria-label="Project type">
+          <button aria-pressed="true" data-filter="all">All</button>
+          <button aria-pressed="false" data-filter="hardware">Hardware</button>
+          <button aria-pressed="false" data-filter="software">Software</button>
+        </div>
+        <input id="search" type="search" placeholder="Search projects, tools, awards…" aria-label="Search projects">
+      </div>
+      <p class="micro" id="total" role="status"></p>
+      <div id="results"></div>
+    </div>
+  </section>
+  <section id="experience" class="chapter"><div class="wrap timeline">
+    <div class="career-visual">
+        <h2>Experience<span>.</span></h2>
+        <div class="track">
+          <div class="model motion" tabindex="0" role="group" aria-label="Rotate the vehicle or charging model with arrow keys or by dragging"><img src="assets/images/vehicle.webp" alt=""></div>
+          <div class="readout micro"><i></i><span>Autonomous navigation</span></div>
+        </div>
+      </div>
+    <div class="career">
+      <article class="selected">
+        <div class="micro live">Feb 2025 — Present</div>
+        <h3><button class="job" aria-pressed="true">ARTPARK <svg><use href="#arrow"/></svg></button></h3><strong>Embedded Engineer · Indian Institute of Science</strong>
+        <p>I’m converting an all-terrain vehicle with a combustion engine into an autonomous platform. An STM32 handles low-level control, while a Jetson Orin Nano runs the navigation stack.</p>
+        <p>I built a neural PID controller that adjusts throttle and braking as the terrain changes.</p>
+      </article>
+      <div class="pocket" aria-hidden="true">
+        <div class="model onboard"><img src="assets/images/charger.webp" alt=""></div>
+        <div class="readout micro"><i></i>EV charging · XMC1403 PWM</div>
+      </div>
+      <article>
+        <div class="micro">Jul 2024 — Feb 2025</div>
+        <h3><button class="job" aria-pressed="false">Energy 24/7 <svg><use href="#arrow"/></svg></button></h3><strong>Embedded Engineer</strong>
+        <p>I designed and tested firmware for an O/E/N India on-board charger. An XMC1403 adjusts charging current with PWM based on battery voltage, temperature and the lithium-ion charging profile.</p>
+        <p>I fixed firmware issues reported by customers and delivered an interim build. For an MPPT controller, I assembled components and unit-tested custom RP2040 and ESP32 hardware.</p>
+      </article>
+      <details open>
+        <summary>Internships</summary>
+        <div class="records">
+          <p><strong>Energy 24/7 · Feb – May 2024</strong>Developed RP2040 firmware and debugged custom hardware as an embedded systems designer.</p>
+          <p><strong>IIIT Kottayam · May 2023</strong>Built an e-commerce website during the AWS program.</p>
+          <p><strong>STEAG India · Jun – Jul 2022</strong>Built a modular water purifier in a capacity building program.</p>
+          <p><strong>IFORTIS Worldwide · May – Jun 2021</strong>Developed marketing and sales ideas as a brand ambassador.</p>
+        </div>
+      </details>
+    </div>
+  </div></section>
+  <section id="about" class="chapter"><div class="wrap bio">
+    <div class="badge-zone">
+      <svg class="cord" aria-hidden="true"><path/><path/><path/></svg>
+      <div class="pendant">
+        <button class="badge" aria-label="Flip Nihal’s badge" aria-pressed="false">
+          <span class="clip"></span>
+          <span class="side front">
+            <span class="pass-top"><img src="assets/images/nr.svg" alt=""><span class="micro">Engineer / 01</span></span>
+            <img class="portrait" src="assets/images/profile.webp" alt="Muhammed Nihal C">
+            <strong>Nihal Rahoof</strong><span class="micro">Embedded · Full-stack</span>
+            <span class="barcode"></span>
+          </span>
+          <span class="side back">
+            <span class="micro">On the bench</span>
+            <strong>Firmware.<br>Robotics.<br>Software.</strong>
+            <span class="micro">Muhammed Nihal C</span>
+            <span class="barcode"></span>
+          </span>
+        </button>
+      </div>
+      <span class="micro badge-help">Drag the badge · Tap to flip</span>
+    </div>
+    <div>
+      <h2>About me<span>.</span></h2>
+      <p class="big">I’m Muhammed Nihal C. You can call me Nihal.</p>
+      <p>I started out studying biology and maths. I taught myself to code by building things, then started Hack Club RSET so I’d have people to learn with.</p>
+      <p>Today I work on both sides of a device, from the firmware reading a sensor to the web app that makes the data useful. I also co-founded SOCIAL to help students test and fund their startup ideas.</p>
+      <details open>
+        <summary>Education</summary>
+        <div class="records">
+          <p><strong>B.Tech · Electrical &amp; Electronics Engineering</strong>Rajagiri School of Engineering and Technology, Kochi<br>2020 – 2024 · CGPA 7.9</p>
+          <p><strong>Prestige Public School, Calicut · CBSE</strong>Class 12 · 2017 – 2019 · 8.4<br>Class 10 · 2016 – 2017 · 10</p>
+        </div>
+      </details>
+      <details open>
+        <summary>Awards &amp; publication</summary>
+        <div class="records">
+          <p><strong>PULSE · ICSCC 2025</strong>I presented our underwater rescue system at the 11th International Conference on Smart Computing and Communications. The paper appeared in IEEE Xplore in November 2025.</p>
+          <a class="inline" href="https://ieeexplore.ieee.org/document/11233604" target="_blank" rel="noopener">Read the paper <svg><use href="#arrow"/></svg></a>
+          <p><strong>KTU CERD Award · PULSE</strong>Our team also reached the finals of KSummit and Srishti and presented at the National Student Energy Summit in 2024.</p>
+          <p><strong>O/E/N Technology Innovation Award · 2023</strong>Our EV battery safety project, LBTMS, also reached the KREEPA Green Power Expo finals.</p>
+          <p><strong>HyperOps · IIT Bombay</strong>Runner-up for our Virgin Hyperloop passenger flow system.</p>
+          <p><strong>Millennium Fellowship · 2022 – 2024</strong>SOCIAL was selected for the United Nations Millennium Fellowship program.</p>
+        </div>
+      </details>
+      <a class="inline" href="assets/Muhammed_Nihal_Resume2025.pdf" download>Download resume <svg><use href="#download"/></svg></a>
+    </div>
+  </div></section>
+  <section id="skills" class="wrap chapter split">
+    <div class="instrument"><h2>Skills<span>.</span></h2><canvas class="plot" aria-hidden="true"></canvas></div>
+    <div class="records skills">
+      <p><strong>Firmware &amp; electronics</strong>C, C++, STM32, XMC, RP2040, ESP32, Teensy, MPS, Arduino, Raspberry Pi, UART, CAN, PWM, FreeRTOS, DAVE, KiCad, Altium</p>
+      <p><strong>Robotics &amp; control</strong>ROS, Jetson Orin Nano, sensor integration, PID control, finite state machines, MATLAB</p>
+      <p><strong>AI &amp; machine learning</strong>Python, YOLO, scikit-learn, LangChain, LangGraph, Gemini, GPT, RAG, multi-agent systems</p>
+      <p><strong>Web &amp; data</strong>JavaScript, HTML, CSS, Flask, Node.js, React, PWAs, SQL, MySQL, PostgreSQL, MongoDB, data structures and algorithms</p>
+      <p><strong>Infrastructure</strong>Docker, Kubernetes, Linux, Git, Redis, Celery</p>
+    </div>
+  </section>
+  <section id="leadership" class="wrap chapter split">
+    <div class="instrument"><h2>Leadership<span>.</span></h2><canvas class="plot" aria-hidden="true"></canvas></div>
+    <div class="records">
+      <p><strong>Founder &amp; Lead · Hack Club RSET</strong><small>Jun 2021 — Present</small>I started a campus club for students to learn together through coding sessions, workshops and project demos.</p>
+      <p><strong>Co-founder · SOCIAL</strong><small>Jun 2021 — Present</small>We ran two national bootcamps, offered funding and training for social impact startups and partnered with 180 Degree Consultancy. Our weekly newsletter reached over 1,000 subscribers.</p>
+      <p><strong>Chairman · IEEE RSET Student Branch</strong><small>Mar 2023 — May 2024</small>I led 30 events, grew membership and helped turn an unused bus into an IEEE meeting room.</p>
+      <details open>
+        <summary>More community roles</summary>
+        <div class="records">
+          <p><strong>Webmaster · IEEE RSET</strong><small>Feb 2022 — Mar 2023</small>I built, hosted and maintained the student branch website and event pages.</p>
+          <p><strong>Membership Development Coordinator · IEEE Kerala Section</strong><small>Feb 2023 — Mar 2024</small>I coordinated membership drives and an MDLT-funded event.</p>
+          <p><strong>Millennium Fellow · United Nations</strong><small>Mar 2022 — Mar 2024</small>I completed a semester-long social impact project and organized national bootcamps and hackathons.</p>
+          <p><strong>Alumnus · Millennium Campus Network</strong><small>Mar 2022 — Present</small>I support student founders through SOCIAL and the wider campus network.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section id="blog" class="wrap chapter">
+    <div class="heading">
+      <h2>Blog<span>.</span></h2>
+      <div class="filters" aria-label="Article topics">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="tech" aria-pressed="false">Technology</button>
+        <button data-filter="innovation" aria-pressed="false">Innovation</button>
+        <button data-filter="personal" aria-pressed="false">Personal</button>
+        <button data-filter="tutorial" aria-pressed="false">Tutorials</button>
+      </div>
+    </div>
+    <div id="articles"></div>
+  </section>
+  <section id="services" class="wrap chapter">
+    <div class="heading">
+      <h2>Services<span>.</span></h2>
+      <div class="filters" aria-label="Service type">
+        <button data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="web" aria-pressed="false">Web</button>
+        <button data-filter="embedded" aria-pressed="false">Embedded systems</button>
+        <button data-filter="hardware" aria-pressed="false">Hardware &amp; PCB</button>
+      </div>
+    </div>
+    <div id="offerings"></div>
+  </section>
+  <section id="contact" class="wrap chapter split">
+    <div>
+      <h2>Let’s talk<span>.</span></h2>
+      <p class="big">Have a project in mind?</p>
+      <div class="address">
+        <a href="mailto:Nihalrahoof123@gmail.com">Nihalrahoof123@gmail.com</a>
+        <button aria-label="Copy email" data-copy="Nihalrahoof123@gmail.com"><svg><use href="#copy"/></svg></button>
+      </div>
+      <div class="address">
+        <a href="tel:+918078188354">+91 80781 88354</a>
+        <button aria-label="Copy phone" data-copy="+918078188354"><svg><use href="#copy"/></svg></button>
+      </div>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/nihal-rahoof-242053170" class="inline">LinkedIn <svg><use href="#arrow"/></svg></a>
+        <a href="https://wa.me/918078188354" class="inline">WhatsApp <svg><use href="#arrow"/></svg></a>
+        <a href="https://nihalrahoof.tech/" class="inline">nihalrahoof.tech <svg><use href="#arrow"/></svg></a>
+      </div>
+      <div role="status" id="copied"></div>
+    </div>
+    <form id="message">
+      <label>Your name<input required name="sender" autocomplete="name" maxlength="100"></label>
+      <label>Email<input required type="email" name="email" autocomplete="email"></label>
+      <label>Message<textarea required name="body" rows="4" maxlength="1400"></textarea></label>
+      <button class="btn accent">Open email app <svg><use href="#arrow"/></svg></button>
+    </form>
+  </section>
+</main>
+<footer class="wrap">
+  <img src="assets/images/nr.svg" width="54" alt="NR">
+  <span>© Muhammed Nihal C</span>
+  <a href="#home" class="inline">Back to top <svg><use href="#down"/></svg></a>
+</footer>
+<dialog aria-labelledby="detail-title">
+  <button aria-label="Close" class="close" autofocus><svg><use href="#close"/></svg></button>
+  <article id="detail"></article>
+</dialog>
+</body>
+</html>
